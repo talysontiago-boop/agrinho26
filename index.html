@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TerraViva Tech | Agronegócio Sustentável</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">TerraViva <span>Tech</span></div>
+        <nav>
+            <a href="#sobre">Tecnologia</a>
+            <a href="#simulador">Simulador de Impacto</a>
+            <button class="btn-contato">Fale Conosco</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>O Futuro do Agro é <span>Forte</span> e <span>Sustentável</span></h1>
+            <p>Conectamos inteligência de dados ao campo para aumentar a sua produtividade reduzindo o impacto ambiental.</p>
+            <a href="#simulador" class="btn-primary">Simular Economia</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="features">
+        <h2>Nossa Tecnologia Sustentável</h2>
+        <div class="cards-container">
+            <div class="card">
+                <h3>💧 Sensores de Solo IoT</h3>
+                <p>Monitore a umidade exata da terra em tempo real e economize até 40% de água na irrigação.</p>
+            </div>
+            <div class="card">
+                <h3>📊 IA de Produtividade</h3>
+                <p>Previsões climáticas e análise de solo para plantar no momento perfeito.</p>
+            </div>
+            <div class="card">
+                <h3>🌿 Defesa Biológica</h3>
+                <p>Identificação precoce de pragas por drones, reduzindo o uso de defensivos químicos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="simulador" class="simulator-section">
+        <h2>Simulador de Impacto AgroVerde</h2>
+        <p>Insira o tamanho da sua propriedade e veja a estimativa de recursos salvos por ano com nossa tecnologia:</p>
+        
+        <div class="simulator-box">
+            <label for="hectares">Tamanho da Fazenda (em Hectares):</label>
+            <input type="number" id="hectares" placeholder="Ex: 50" min="1">
+            <button id="btn-calcular">Calcular Impacto</button>
+            
+            <div id="resultado" class="hidden">
+                <h3>Resultado Estimado Anual:</h3>
+                <p>💧 <strong>Água Economizada:</strong> <span id="res-agua">0</span> Litros</p>
+                <p>📉 <strong>Redução de Carbono (CO2):</strong> <span id="res-co2">0</span> kg</p>
+                <p>🚜 <strong>Aumento de Produtividade:</strong> +<span id="res-prod">0</span>%</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 TerraViva Tech. Tecnologia para alimentar o mundo, preservando a Terra.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
